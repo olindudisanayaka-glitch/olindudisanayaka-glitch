@@ -15,10 +15,7 @@ I build billing, pharmacy and marketplace systems that real businesses use every
 </div>
 
 ---
-## 🏢 Founder, KYNEXSYSTEMS
 
-I run **KYNEXSYSTEMS**, a small software company building business systems for pharmacies and retail.
-🌐 [YOUR-KYNEX-WEBSITE](https://YOUR-KYNEX-WEBSITE) · 💊 Product: **Pharmacy Management System** (multi-tenant SaaS)
 ## 👋 About
 
 I'm a software engineering student who ships real software, not just practice projects. My billing system runs in a working photo studio, and I'm currently building a multi-tenant pharmacy platform with **Kynex Systems**. I care about clean backends, reliable databases and interfaces people can use without training.
