@@ -10,7 +10,7 @@ I build billing, pharmacy and marketplace systems that real businesses use every
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN/)
 [![Email](https://img.shields.io/badge/Hire%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL@gmail.com)
 
-📍 Sri Lanka &nbsp;·&nbsp; 🎓 HNDSE, NIBM Kurunegala &nbsp;·&nbsp; 🟢 Open to internships & freelance
+📍 Sri Lanka &nbsp;·&nbsp; 🎓 HNDSE, NIBM Kurunegala &nbsp;·&nbsp; 🟢 Open to internships & freelance 🟢   Founder of KYNEXSYSTEMS
 
 </div>
 
