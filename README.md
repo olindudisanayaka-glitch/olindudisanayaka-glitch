@@ -1,100 +1,126 @@
 <div align="center">
 
-```
- ┌──────────────────────────────────────────────┐
- │  olindu@nibm:~$ whoami                       │
- │  > Olindu Disanayaka                         │
- │  > full stack dev · HNDSE · Kurunegala, LK   │
- │  > status: shipping real systems for real    │
- │            businesses                        │
- └──────────────────────────────────────────────┘
-```
+# Olindu Disanayaka
 
-![Followers](https://img.shields.io/github/followers/olindudisanayaka-glitch?label=followers&style=flat-square&color=0ea5e9&labelColor=0b1220)
-![Views](https://komarev.com/ghpvc/?username=olindudisanayaka-glitch&label=views&color=0ea5e9&style=flat-square&labelColor=0b1220)
+### Full Stack Developer · Business Systems & APIs
+
+I build billing, pharmacy and marketplace systems that real businesses use every day.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://YOUR-PORTFOLIO-LINK)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN/)
+[![Email](https://img.shields.io/badge/Hire%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL@gmail.com)
+
+📍 Sri Lanka &nbsp;·&nbsp; 🎓 HNDSE, NIBM Kurunegala &nbsp;·&nbsp; 🟢 Open to internships & freelance
 
 </div>
 
 ---
 
-## `~/about`
+## 👋 About
 
-```ts
-const olindu = {
-  role: "Full Stack Developer",
-  studying: "HNDSE @ NIBM Kurunegala",
-  buildsFor: ["photo studios", "pharmacies", "food businesses"],
-  stack: {
-    web: ["React", "Next.js", "TypeScript", "Tailwind"],
-    backend: ["PHP", "Node.js", "NestJS", "C#"],
-    data: ["MySQL", "PostgreSQL"],
-    mobile: ["Kotlin"],
-    ml: ["Python"],
-  },
-  principle: "Software should solve a real problem on day one.",
-  currentlyLearning: ["multi-tenant architecture", "scalable APIs"],
-  askMeAbout: ["Web apps", "REST APIs", "Databases", "Business software"],
-};
-```
+I'm a software engineering student who ships real software, not just practice projects. My billing system runs in a working photo studio, and I'm currently building a multi-tenant pharmacy platform with **Kynex Systems**. I care about clean backends, reliable databases and interfaces people can use without training.
 
 ---
 
-## `~/now`
+## 🏆 Case Studies
 
-| | |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 💊 Pharmacy Management System
+**Built with Kynex Systems**
+
+**Problem:** Pharmacies need one system to manage stock, sales and staff.
+**Solution:** A multi-tenant SaaS, so many pharmacies can use one platform with separate data.
+**Focus:** Architecture, data isolation, scalability.
+
+[🔗 View repository](https://github.com/olindudisanayaka-glitch/PharmacyManageSystem)
+
+</td>
+<td width="50%" valign="top">
+
+### 🧾 Studio Billing System
+**Private · Live in production**
+
+**Problem:** A photo studio tracked invoices and payments by hand.
+**Solution:** Full billing with invoices, payments, expenses, cheques and WhatsApp sending.
+**Stack:** PHP · MySQL · JavaScript
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🛒 TrustMart
+**Final year project**
+
+**Problem:** Buying second-hand goods online is risky.
+**Solution:** A marketplace with item verification to build buyer trust.
+**Stack:** Kotlin
+
+[🔗 View repository](https://github.com/olindudisanayaka-glitch/TrustMart)
+
+</td>
+<td width="50%" valign="top">
+
+### 🍔 Urben Food
+**Private**
+
+**Problem:** A food business needed online ordering.
+**Solution:** A backend API plus a customer website.
+**Stack:** C# · TypeScript
+
+</td>
+</tr>
+</table>
+
+Also built: ❤️ **Heart Disease Prediction**, a Python machine learning model (private).
+
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+| Area | Technologies |
 | :-- | :-- |
-| 🔨 **Building** | A multi-tenant pharmacy SaaS with **Kynex Systems** |
-| 📚 **Studying** | Advanced backend design and system architecture |
-| 🧾 **Shipped** | A full billing and invoice system running in a real photo studio |
-| 🎯 **Next** | Bigger systems, cleaner code, better UX |
+| **Frontend** | HTML · CSS · JavaScript · TypeScript · React · Next.js · Tailwind · Bootstrap |
+| **Backend** | PHP · Node.js · NestJS · C# |
+| **Database** | MySQL · PostgreSQL |
+| **Mobile / ML** | Kotlin · Python |
+| **Tools** | Git · GitHub · VS Code · Figma |
 
----
-
-## `~/projects`
-
-| Project | What it does | Stack |
-| :-- | :-- | :-- |
-| 💊 [**PharmacyManageSystem**](https://github.com/olindudisanayaka-glitch/PharmacyManageSystem) | Inventory, sales and management for pharmacies, built with Kynex Systems | Multi-tenant SaaS |
-| 🛒 [**TrustMart**](https://github.com/olindudisanayaka-glitch/TrustMart) | Second-hand marketplace with item verification | Kotlin |
-| 🧾 **Studio Billing** 🔒 | Invoices, payments, expenses, cheques and WhatsApp sending | PHP · MySQL · JS |
-| 🍔 **Urben Food** 🔒 | Food ordering API and website | C# · TypeScript |
-| ❤️ **Heart Disease Predictor** 🔒 | ML model that predicts heart disease risk | Python |
-
-<sub>🔒 Private projects, shown for reference only.</sub>
-
----
-
-## `~/toolbox`
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,nestjs,tailwind,bootstrap&perline=10" alt="Frontend and Node" /><br/>
-<img src="https://skillicons.dev/icons?i=php,py,cs,kotlin,postgres,mysql&perline=10" alt="Backend and databases" /><br/>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma&perline=10" alt="Tools" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,nestjs,tailwind,bootstrap,php,py,cs,kotlin,postgres,mysql,git,github,vscode,figma&perline=10" alt="Skills" />
 
 </div>
 
 ---
 
-## `~/stats`
+## ⚙️ How I Work
+
+1. **Understand the business first.** I learn how the client works before writing code.
+2. **Design the data.** A clean database makes everything else easier.
+3. **Build in small, working pieces.** Each part is tested before the next.
+4. **Ship and improve.** Real users give the best feedback.
+
+---
+
+## 📊 GitHub Activity
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=olindudisanayaka-glitch&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=olindudisanayaka-glitch&layout=compact&theme=midnight-purple&hide_border=true" alt="Top languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=olindudisanayaka-glitch&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=olindudisanayaka-glitch&layout=compact&theme=tokyonight&hide_border=true" alt="Languages" />
 
 </div>
 
 ---
 
-## `~/contact`
+## 📬 Let's Work Together
 
-<div align="center">
+I'm looking for **internship roles** and **freelance projects** in web development, backend APIs and business software.
 
-[![GitHub](https://img.shields.io/badge/github-0b1220?style=flat-square&logo=github&logoColor=white)](https://github.com/olindudisanayaka-glitch)
-[![LinkedIn](https://img.shields.io/badge/linkedin-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN/)
-[![Email](https://img.shields.io/badge/email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL@gmail.com)
+**📧 YOUR-EMAIL@gmail.com** &nbsp;·&nbsp; **💼 [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN/)**
 
-<sub>`while (alive) { learn(); build(); ship(); }`</sub>
-
-</div>
+<sub>🔒 Private projects are shown for reference. Code is available to discuss in interviews.</sub>
