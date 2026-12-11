@@ -8,7 +8,7 @@ I build billing, pharmacy and marketplace systems that real businesses use every
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://YOUR-PORTFOLIO-LINK)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN/)
-[![Email](https://img.shields.io/badge/Hire%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL@gmail.com)
+[![Email](olindudisanayaka@gmail.com)
 
 📍 Sri Lanka &nbsp;·&nbsp; 🎓 HNDSE, NIBM Kurunegala &nbsp;·&nbsp; 🟢 Open to internships & freelance 🟢   Founder of KYNEX IT SOLUTION 
 
@@ -27,7 +27,17 @@ I'm a software engineering student who ships real software, not just practice pr
 <table>
 <tr>
 <td width="50%" valign="top">
+### 💊 Pharmacy Management System
+**Built with Kynex Systems**
 
+**Problem:** Pharmacies need one system to manage stock, sales and staff.
+**Solution:** A multi-tenant SaaS, so many pharmacies can use one platform with separate data.
+**Focus:** Architecture, data isolation, scalability.
+
+[🔗 View repository](https://github.com/olindudisanayaka-glitch/PharmacyManageSystem)
+
+</td>
+<td width="50%" valign="top">
 ### 💊 Pharmacy Management System
 **Built with Kynex Systems**
 
