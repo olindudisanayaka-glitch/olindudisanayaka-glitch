@@ -27,17 +27,7 @@ I'm a software engineering student who ships real software, not just practice pr
 <table>
 <tr>
 <td width="50%" valign="top">
-### 💊 Pharmacy Management System
-**Built with Kynex Systems**
 
-**Problem:** Pharmacies need one system to manage stock, sales and staff.
-**Solution:** A multi-tenant SaaS, so many pharmacies can use one platform with separate data.
-**Focus:** Architecture, data isolation, scalability.
-
-[🔗 View repository](https://github.com/olindudisanayaka-glitch/PharmacyManageSystem)
-
-</td>
-<td width="50%" valign="top">
 ### 💊 Pharmacy Management System
 **Built with Kynex Systems**
 
